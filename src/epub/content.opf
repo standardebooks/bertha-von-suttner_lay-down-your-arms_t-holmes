@@ -53,7 +53,7 @@
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/49294</dc:source>
 		<dc:source>https://archive.org/details/laydownyourarmsa00suttuoft</dc:source>
-		<meta property="schema:wordCount">153189</meta>
+		<meta property="schema:wordCount">153185</meta>
 		<meta property="schema:educationalLevel">68.91</meta>
 		<link href="https://en.wikipedia.org/wiki/Die_Waffen_nieder!" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
